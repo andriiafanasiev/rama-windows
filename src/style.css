@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./lib/base.css";
 
 @theme {
   --color-graphite: #1f2328;
@@ -8,3 +9,36 @@
   --color-signal: #f2b705;
   --font-sans: "Onest", system-ui, sans-serif;
 }
+
+:root { --focus: var(--color-graphite); --cursor: #f4f5f6; --cursor-active: #f2b705; --cursor-label: #1f2328; }
+
+@layer base {
+  body { @apply bg-paper text-graphite font-sans antialiased; }
+}
+
+[data-header].is-scrolled, .page-solid [data-header] { background: rgb(244 245 246 / .86); backdrop-filter: blur(14px); }
+.menu-open [data-header] { background: transparent; backdrop-filter: none; color: var(--color-paper); }
+
+.giant { font-weight: 900; font-size: 31vw; line-height: .74; letter-spacing: -.075em; white-space: nowrap; }
+
+/* Calculator controls */
+.opt { @apply block cursor-pointer rounded-xl border border-graphite/15 bg-white px-4 py-3 transition-colors; }
+.peer:checked + .opt { @apply border-graphite bg-graphite text-white; }
+.peer:focus-visible + .opt, .peer:focus-visible + .swatch { outline: 2px solid var(--color-signal); outline-offset: 2px; }
+.swatch { display: block; width: 44px; height: 44px; border-radius: 999px; background: var(--c); box-shadow: inset 0 0 0 1px rgb(0 0 0 / .15); transition: box-shadow .3s; }
+.peer:checked + .swatch { box-shadow: inset 0 0 0 1px rgb(0 0 0 / .15), 0 0 0 3px var(--color-paper), 0 0 0 5px var(--color-graphite); }
+input[type="range"] { accent-color: var(--color-graphite); width: 100%; }
+
+.field { @apply w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3.5 text-white outline-none transition-colors; }
+.field:focus { @apply border-signal; }
+.field option { @apply text-graphite; }
+
+/* Profile anatomy hotspots */
+.hotspot { position: absolute; translate: -50% -50%; width: 34px; height: 34px; border-radius: 999px; background: var(--color-signal); color: var(--color-graphite); font-weight: 700; font-size: 14px; display: grid; place-items: center; box-shadow: 0 6px 18px -6px rgb(0 0 0 / .4); }
+.hotspot::before { content: ""; position: absolute; inset: -6px; border-radius: inherit; border: 2px solid var(--color-signal); animation: ping 2s cubic-bezier(0,0,.2,1) infinite; }
+.hotspot[aria-pressed="true"] { background: var(--color-graphite); color: var(--color-signal); }
+.hotspot[aria-pressed="true"]::before { border-color: var(--color-graphite); }
+@keyframes ping { 75%, 100% { transform: scale(1.6); opacity: 0; } }
+
+.tab { @apply rounded-full border border-graphite/15 px-4 py-2.5 text-sm font-semibold whitespace-nowrap transition-colors; }
+.tab[aria-selected="true"] { @apply border-graphite bg-graphite text-white; }
