@@ -151,6 +151,65 @@
       </div>
     </section>
 
+    <!-- Calculator -->
+    <section id="calculator" class="py-20 md:py-28">
+      <div class="mx-auto max-w-[1440px] px-5 lg:px-8">
+        <h2 data-split class="max-w-3xl text-[clamp(2.4rem,7vw,5.6rem)] font-extrabold leading-[0.95] tracking-tight">Скільки коштує вікно</h2>
+        <p class="mt-4 max-w-xl text-graphite/70">Орієнтовна ціна за вашими розмірами. Точну суму назве замірник після виїзду, це безкоштовно.</p>
+
+        <div class="mt-10 grid gap-4 lg:grid-cols-[1.35fr_1fr]">
+          <form id="calc" class="grid gap-8 rounded-3xl bg-white p-5 sm:p-8">
+            <div class="grid gap-6 sm:grid-cols-2">
+              <label class="grid gap-3"><span class="flex justify-between text-sm font-semibold">Ширина <output id="w-val" class="font-normal text-graphite/60"></output></span>
+                <input type="range" name="width" min="500" max="3000" step="50" value="1400" />
+              </label>
+              <label class="grid gap-3"><span class="flex justify-between text-sm font-semibold">Висота <output id="h-val" class="font-normal text-graphite/60"></output></span>
+                <input type="range" name="height" min="500" max="2500" step="50" value="1400" />
+              </label>
+            </div>
+            <fieldset><legend class="text-sm font-semibold">Профіль</legend><div data-profiles class="mt-3 grid gap-2 sm:grid-cols-3"></div></fieldset>
+            <fieldset><legend class="text-sm font-semibold">Склопакет</legend><div data-glass class="mt-3 grid gap-2 sm:grid-cols-3"></div></fieldset>
+            <div class="grid gap-6 sm:grid-cols-2">
+              <fieldset>
+                <legend class="text-sm font-semibold">Стулки, що відкриваються</legend>
+                <div class="mt-3 grid grid-cols-3 gap-2">
+                  <label><input class="peer sr-only" type="radio" name="sashes" value="0" /><span class="opt text-center">Глухе</span></label>
+                  <label><input class="peer sr-only" type="radio" name="sashes" value="1" checked /><span class="opt text-center">1</span></label>
+                  <label><input class="peer sr-only" type="radio" name="sashes" value="2" /><span class="opt text-center">2</span></label>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend class="text-sm font-semibold">Колір рами: <span id="color-name" class="font-normal"></span></legend>
+                <div data-colors class="mt-3 flex gap-3"></div>
+              </fieldset>
+            </div>
+            <fieldset class="grid gap-3">
+              <legend class="mb-3 text-sm font-semibold">Додатково</legend>
+              <label class="flex cursor-pointer items-center gap-3"><input type="checkbox" name="install" checked class="size-5 accent-graphite" />Монтаж, відкоси і вивіз старого вікна</label>
+              <label class="flex cursor-pointer items-center gap-3"><input type="checkbox" name="net" class="size-5 accent-graphite" />Москітна сітка</label>
+              <label class="flex cursor-pointer items-center gap-3"><input type="checkbox" name="sill" class="size-5 accent-graphite" />Нове підвіконня</label>
+            </fieldset>
+          </form>
+
+          <div class="flex flex-col rounded-3xl bg-graphite p-5 text-white sm:p-8 lg:sticky lg:top-24 lg:self-start">
+            <svg viewBox="0 0 260 250" class="mx-auto w-full max-w-[300px]" role="img" aria-label="Схема вікна з обраними розмірами">
+              <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dbe9f1"/><stop offset="1" stop-color="#a9c4d4"/></linearGradient></defs>
+              <rect id="preview-frame" rx="4" stroke-width="3" />
+              <g id="preview-panes"></g>
+              <text id="dim-w" text-anchor="middle" font-size="10" fill="#f2b705" font-family="Onest, sans-serif"></text>
+              <text id="dim-h" text-anchor="middle" font-size="10" fill="#f2b705" font-family="Onest, sans-serif"></text>
+            </svg>
+            <ul id="calc-lines" class="mt-6 grid gap-2 border-t border-white/15 pt-5 text-sm"></ul>
+            <div class="mt-5 flex items-end justify-between gap-4 border-t border-white/15 pt-5">
+              <span class="text-white/60">Орієнтовно</span>
+              <output id="calc-price" class="text-4xl font-extrabold tracking-tight text-signal" aria-live="polite"></output>
+            </div>
+            <a href="#contact" class="mt-6 block rounded-full bg-white px-6 py-3.5 text-center font-semibold text-graphite transition-colors hover:bg-signal">Замовити точний замір</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 </body>
 </html>
