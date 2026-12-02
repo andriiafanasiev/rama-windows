@@ -252,6 +252,37 @@
       </div>
     </section>
 
+    <!-- Contact -->
+    <section id="contact" class="mx-auto max-w-[1440px] px-5 py-20 md:py-28 lg:px-8">
+      <div class="grid grid-cols-1 gap-12 lg:grid-cols-2">
+        <div>
+          <h2 data-split class="text-[clamp(2.4rem,7vw,5.6rem)] font-extrabold leading-[0.95] tracking-tight">Викликати замірника</h2>
+          <p class="mt-5 max-w-md text-lg text-graphite/70">Передзвонимо протягом години в робочий час і домовимося про день виїзду.</p>
+          <dl class="mt-10 grid gap-6 sm:grid-cols-2">
+            <div><dt class="text-sm text-graphite/50">Шоурум і виробництво</dt><dd class="mt-1">Дніпро, вул. Криворізька, 7</dd></div>
+            <div><dt class="text-sm text-graphite/50">Графік</dt><dd class="mt-1">Пн–Пт 8:00–18:00, Сб 9:00–15:00</dd></div>
+            <div><dt class="text-sm text-graphite/50">Телефон</dt><dd class="mt-1"><a class="font-semibold hover:underline" href="tel:+380567001020">+380 56 700 10 20</a></dd></div>
+            <div><dt class="text-sm text-graphite/50">Пошта</dt><dd class="mt-1"><a class="hover:underline" href="mailto:hello@rama.example">hello@rama.example</a></dd></div>
+          </dl>
+        </div>
+        <div class="rounded-3xl bg-graphite p-5 text-white sm:p-8">
+          <form class="grid gap-4" data-demo-form="contact-done" novalidate>
+            <label class="grid gap-2 text-sm">Ім'я<input class="field" name="name" autocomplete="name" required /></label>
+            <label class="grid gap-2 text-sm">Телефон<input class="field" name="phone" type="tel" autocomplete="tel" placeholder="+380" required /></label>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <label class="grid gap-2 text-sm">Населений пункт<select class="field" name="city"><option>Дніпро</option><option>Кам'янське</option><option>Самар</option><option>Інший у області</option></select></label>
+              <label class="grid gap-2 text-sm">Зручно приїхати<select class="field" name="when"><option>Найближчим часом</option><option>У будній день</option><option>У суботу</option></select></label>
+            </div>
+            <label class="grid gap-2 text-sm">Що замінити, за бажанням<input class="field" name="note" placeholder="Наприклад, 3 вікна і балконний блок" /></label>
+            <button class="mt-2 rounded-full bg-signal px-7 py-4 font-semibold text-graphite transition-colors hover:bg-white">Викликати замірника</button>
+          </form>
+          <div id="contact-done" hidden tabindex="-1" class="py-6">
+            <p class="text-3xl font-extrabold">Заявку прийнято</p>
+            <p class="mt-2 text-white/70">Менеджер передзвонить протягом години в робочий час.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 </body>
 </html>
