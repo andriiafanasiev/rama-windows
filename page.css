@@ -1,0 +1,16 @@
+/* page CSS: only what the kit leaves to the page */
+.credits > summary::after { content: "Джерела"; }
+@media (min-width: 1024px) { .book__photo { aspect-ratio: 1 / 1; } }
+@media (max-width: 1023px) { .book__photo { aspect-ratio: 4 / 3; margin-top: var(--s-6); } }
+
+/* the three other products: a 1:1 photograph beside the name and one line, a rule closing each row */
+.product-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-5); }
+.product-row { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: var(--s-5); align-items: center; color: inherit; text-decoration: none; padding-bottom: var(--s-5); border-bottom: 1px solid var(--line); }
+.product-row__pic { display: block; overflow: hidden; border-radius: var(--r-md); }
+.product-row__pic > img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; transition: transform 600ms var(--ease); }
+@media (hover: hover) and (pointer: fine) { .product-row:hover .product-row__pic > img { transform: scale(1.03); } }
+.product-row__text { display: grid; gap: var(--s-1); }
+.product-row__name { font: 500 var(--t-card)/1.3 var(--font-text); }
+@media (max-width: 1023px) { #products .tile { margin-top: var(--s-6); } }
+@media (max-width: 639px) { .product-row { grid-template-columns: 96px minmax(0, 1fr); } }
+@media (min-width: 640px) { #steps { --h: 2; } }

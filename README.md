@@ -1,37 +1,41 @@
-# RAMA · windows and doors manufacturer website
+# RAMA
 
-Two-page website for a fictional window and door manufacturer in Dnipro. Built mobile first as a portfolio piece for small-business sites.
+One-page website concept for a window and door maker and installer in Dnipro. Ukrainian copy, built mobile first.
 
 **Live:** https://andriiafanasiev.github.io/rama-windows/
 
-## Pages
+## How it is built
 
-- **Home** (`index.html`): hero, products, profile anatomy, price calculator, process, projects, measurement request
-- **Catalog** (`catalog.html`): products by category in tabs (deep links like `catalog.html#doors`) and a profile comparison table
+The page follows the [taste-skill](https://github.com/leonxlnx/taste-skill) design system (MIT): every section is exactly one or two screens tall, every block sits on one 12-column grid with equal edges, and motion is limited to three layers:
 
-## Highlights
+1. the hero enters once on load,
+2. one scroll moment: pinned-chapters (measuring, production and fitting),
+3. hover and press feedback on every link, button and linked photo.
 
-- Window price calculator: size, profile, glazing, opening sashes, frame colour, extras, with an itemised breakdown
-- Live SVG preview that keeps real proportions, shows opening sashes, dimensions and the chosen frame colour
-- Interactive cross-section of the frame profile with hotspots
-- Tilted hero card that straightens on scroll, process line that draws itself, swipe gallery of projects
-- Smooth scrolling (Lenis), heading reveals (GSAP + SplitText), `prefers-reduced-motion` respected
+Nothing fades in on scroll, there is no smooth-scroll library and no parallax. With reduced motion the page is static.
+
+Sections: a full-bleed photo hero, product tiles, the process, a profile comparison, an open FAQ, a measuring request form.
 
 ## Stack
 
-Vite (multi-page), Tailwind CSS v4, GSAP, Lenis, vanilla JS modules. Font: Onest. Photos: Unsplash.
+Plain HTML and CSS with the kit's own scripts, no build step. The files in `assets/` are the taste-skill kit, copied unchanged; `page.css` holds the few rules specific to this page. Type: IBM Plex Sans from Google Fonts. Photos: Unsplash.
 
-Calculator rates live in `src/data.js`.
+```
+index.html     the page
+page.css       page-specific rules
+assets/        taste-skill kit (system, motion, layout, moments)
+favicon.svg
+```
 
 ## Run locally
 
 ```bash
-npm install
-npm run dev
+python3 -m http.server 8000
+# open http://localhost:8000
 ```
 
-`npm run build` outputs a static site to `dist/`. Every push to `main` deploys to GitHub Pages via `.github/workflows/deploy.yml`.
+Deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`.
 
 ## Notes
 
-The company, address and prices are made up. Forms do not send data anywhere. Content is in Ukrainian.
+This is a concept: prices and opening hours are placeholders marked with `data-assumed` in the markup, the booking form sends to a `.example` address, and the photographs stand in for the client's own.

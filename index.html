@@ -1,303 +1,238 @@
 <!doctype html>
-<html lang="uk">
+<html lang="uk" data-type="service" data-radius="soft" data-buttons="block" data-motion>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>РАМА, вікна та двері на заміну у Дніпрі</title>
-  <meta name="description" content="Власне виробництво металопластикових вікон, вхідних дверей і розсувних систем у Дніпрі. Калькулятор вартості онлайн, безкоштовний замір, монтаж за один день." />
-  <meta name="theme-color" content="#f4f5f6" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231f2328'/><rect x='8' y='8' width='16' height='16' fill='none' stroke='%23f2b705' stroke-width='3'/></svg>" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <script>document.documentElement.classList.add('js')</script>
-  <script type="module" src="/src/main.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RAMA: вікна і двері з монтажем у Дніпрі</title>
+<meta name="description" content="Металопластикові вікна, вхідні двері, розсувні системи і панорамне скління. Власне виробництво в Дніпрі, замір і монтаж нашою бригадою.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="RAMA: вікна і двері з монтажем у Дніпрі">
+<meta property="og:description" content="Власне виробництво в Дніпрі, замір і монтаж нашою бригадою.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1706164971309-fb4785fe6ceb?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#efe9e0">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wdth,wght@85..100,400..700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #efe9e0; --p-surface: #e2d9cb; --p-ink: #22261f; --p-muted: #5a5c53;
+  --p-accent: #2e5b44; --p-accent-ink: #ffffff; --p-action: #2e5b44; --p-action-ink: #ffffff;
+  --p-inv-bg: #22261f; --p-inv-surface: #2e322a; --p-inv-ink: #efe9e0; --p-inv-muted: #a19e96;
+  --p-inv-accent: #efe9e0; --p-inv-accent-ink: #22261f; --p-inv-action: #efe9e0; --p-inv-action-ink: #22261f;
+  --font-display: "IBM Plex Sans", system-ui, sans-serif;
+  --font-text: "IBM Plex Sans", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.025em;
+  --display-tracking-xl: -0.035em;
+  --ly-scale: 0.98;
+}
+</style>
+<link rel="stylesheet" href="page.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
 </head>
+<!-- type: service (window and door maker and installer)
+     deal: hero photo (re-dealt: the first deal, film, repeated the last page's hero), nav-mega, footer-visit,
+           close-type, rhythm space, buttons block, mark arc
+     palette clay-pine: the warm stone of a fresh reveal and the green of a pine frame
+     type plex (the dealt newsreader, albert and zilla have no Cyrillic)
+     moment: pinned-chapters in #steps
+     no prices: the brief gives none, so each product says the price comes after the measuring visit -->
 <body>
-  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2">Перейти до змісту</a>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">До змісту</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>RAMA</a>
+    <nav class="nav__links" aria-label="Головне">
+      <div class="nav__item">
+        <a class="nav__link" href="#products">Вироби <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Вікна</p>
+              <a href="#products">Поворотно-відкидні<span>Для квартир і будинків</span></a>
+              <a href="#products">Панорамні<span>До підлоги, до 3,2 м</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Двері і системи</p>
+              <a href="#products">Вхідні двері<span>З терморозривом</span></a>
+              <a href="#products">Розсувні системи<span>HST і PSK на терасу</span></a>
+            </div>
+            <a class="menu-card span-3 start-10" href="#faq">
+              <div class="panel"><img class="frame__img" src="https://images.unsplash.com/photo-1787539386490-85a97302af03?auto=format&fit=crop&w=600&h=338&q=80" alt="Вікно в чорній рамі в кімнаті з дерев’яною підлогою" loading="lazy"></div>
+              <span class="t-card">Який профіль обрати</span>
+              <span class="t-small muted">3, 5 або 7 камер</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#steps">Монтаж</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">Питання</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#book">Замовити замір</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Меню">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
 
-  <header data-header class="fixed inset-x-0 top-0 z-50">
-    <div class="mx-auto flex max-w-[1440px] items-center justify-between gap-4 px-5 py-3.5 lg:px-8">
-      <a href="./" class="relative z-10 flex items-center gap-2 font-extrabold">
-        <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><rect x="2" y="2" width="18" height="18" fill="none" stroke="currentColor" stroke-width="3"/><path d="M11 2v18" stroke="currentColor" stroke-width="2"/></svg>
-        РАМА
-      </a>
-      <nav class="hidden lg:block" aria-label="Головне меню">
-        <ul class="flex items-center gap-8 text-sm font-medium">
-          <li><a class="hover:opacity-60" href="catalog.html">Каталог</a></li>
-          <li><a class="hover:opacity-60" href="#anatomy-section">Технологія</a></li>
-          <li><a class="hover:opacity-60" href="#calculator">Калькулятор</a></li>
-          <li><a class="hover:opacity-60" href="#projects">Роботи</a></li>
-          <li><a class="hover:opacity-60" href="#contact">Контакти</a></li>
+<main id="top">
+  <section class="hero hero--photo" data-enter data-calm="left" aria-labelledby="hero-h">
+    <img class="hero__bg" src="https://images.unsplash.com/photo-1706164971309-fb4785fe6ceb?auto=format&fit=crop&w=2000&q=80" srcset="https://images.unsplash.com/photo-1706164971309-fb4785fe6ceb?auto=format&fit=crop&w=800&h=1000&q=80 800w, https://images.unsplash.com/photo-1706164971309-fb4785fe6ceb?auto=format&fit=crop&w=1400&q=80 1400w, https://images.unsplash.com/photo-1706164971309-fb4785fe6ceb?auto=format&fit=crop&w=2000&q=80 2000w" sizes="100vw" alt="Білий будинок у сутінках з великими вікнами і освітленими засклененими дверима" style="--ly-pos: 50% 50%; --ly-pos-phone: 62% 50%" fetchpriority="high" data-source="library" data-subject="a house with new windows">
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Вікна і двері під ключ у Дніпрі</h1>
+        <p class="hero__lead">Вікна, двері і розсувні системи з власного цеху. Безкоштовний замір, монтаж через 14 днів.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#book">Замовити замір<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#products">Подивитися вироби</a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="products" aria-labelledby="products-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-6">
+          <div class="section-head"><h2 id="products-h">Що ми виготовляємо</h2><p>Ціну рахуємо після заміру: вона залежить від розміру, профілю і склопакета.</p></div>
+        <ul class="product-list">
+          <li><a class="product-row" href="#book"><span class="product-row__pic"><img src="https://images.unsplash.com/photo-1613544723301-176686aa9f09?auto=format&fit=crop&w=400&h=400&q=80" alt="Темні вхідні двері зі склом у світлому ганку" loading="lazy" data-source="library" data-subject="an entrance door"></span><span class="product-row__text"><span class="product-row__name">Вхідні двері</span><span>З терморозривом і замком на кілька точок.</span></span></a></li>
+          <li><a class="product-row" href="#book"><span class="product-row__pic"><img src="https://images.unsplash.com/photo-1702724758750-9ff8d50f02e5?auto=format&fit=crop&w=400&h=400&q=80" alt="Розсувна скляна стулка в темно-зеленій рамі" loading="lazy" data-source="library" data-subject="a sliding door"></span><span class="product-row__text"><span class="product-row__name">Розсувні системи</span><span>На терасу і в сад, поріг урівень з підлогою.</span></span></a></li>
+          <li><a class="product-row" href="#book"><span class="product-row__pic"><img src="https://images.unsplash.com/photo-1726471809607-b7f016a1696e?auto=format&fit=crop&w=400&h=400&q=80" alt="Будинок з панорамним склінням на першому поверсі" loading="lazy" data-source="library" data-subject="panoramic glazing"></span><span class="product-row__text"><span class="product-row__name">Панорамне скління</span><span>Вікна в підлогу висотою до 3,2 м.</span></span></a></li>
         </ul>
-      </nav>
-      <div class="relative z-10 flex items-center gap-2">
-        <a href="tel:+380567001020" class="hidden text-sm font-semibold md:block">+380 56 700 10 20</a>
-        <a href="#contact" class="hidden rounded-full bg-graphite px-5 py-2.5 text-sm font-semibold text-white sm:inline-block" data-magnetic>Замір безкоштовно</a>
-        <button type="button" data-menu-btn aria-expanded="false" aria-controls="menu" aria-label="Відкрити меню" class="grid size-11 place-items-center rounded-full border border-current/25 lg:hidden">
-          <span class="grid gap-1.5"><span class="bar block h-0.5 w-5 bg-current"></span><span class="bar block h-0.5 w-5 bg-current"></span></span>
-        </button>
+        </div>
+        <a class="tile tile--wide span-6 start-7" href="#book">
+          <div class="tile__media"><img src="https://images.unsplash.com/photo-1613324061338-19d4528a5be9?auto=format&fit=crop&w=1300&h=732&q=80" alt="Велике вікно в білій рамі з видом на дерева" loading="lazy" data-source="library" data-subject="a tilt-and-turn window"></div>
+          <div class="tile__head"><h3>Вікна</h3></div>
+          <p>Поворотно-відкидні, з фрамугою і балконні блоки для квартир і будинків.</p>
+        </a>
       </div>
     </div>
-  </header>
+  </section>
 
-  <div id="menu" data-menu class="fixed inset-0 z-40 flex flex-col bg-graphite px-5 pb-8 pt-24 text-white lg:hidden">
-    <ul class="space-y-1 text-[11vw] font-extrabold leading-[1.15] tracking-tight">
-      <li class="overflow-hidden"><a href="catalog.html" class="block" data-menu-item>Каталог</a></li>
-      <li class="overflow-hidden"><a href="#calculator" class="block" data-menu-item>Калькулятор</a></li>
-      <li class="overflow-hidden"><a href="#projects" class="block" data-menu-item>Роботи</a></li>
-      <li class="overflow-hidden"><a href="#contact" class="block" data-menu-item>Контакти</a></li>
-    </ul>
-    <a href="tel:+380567001020" class="mt-auto text-2xl font-bold text-signal">+380 56 700 10 20</a>
-  </div>
-
-  <main id="main">
-    <!-- Hero -->
-    <section data-hero class="overflow-hidden pt-20 md:pt-16">
-      <p class="giant select-none text-center" aria-hidden="true">РАМА</p>
-      <div class="mx-auto max-w-6xl px-3 pb-16 sm:px-8 md:pb-24">
-        <div class="tilt relative isolate -mt-[9vw] overflow-hidden rounded-[22px] border-[6px] border-graphite bg-graphite shadow-[0_50px_90px_-30px_rgb(31_35_40/.6)] sm:rounded-[28px] sm:border-[10px]" style="transform: rotate(-2.5deg)">
-          <img class="absolute inset-0 -z-10 h-full w-full object-cover" src="https://images.unsplash.com/photo-1724931282671-2d3bcd6de8f2?auto=format&fit=crop&w=2000&q=80" alt="Чорний сучасний будинок з великими вікнами" fetchpriority="high" />
-          <div class="absolute inset-0 -z-10 bg-gradient-to-t from-graphite/85 via-graphite/30 to-transparent md:bg-gradient-to-r"></div>
-          <div class="flex min-h-[480px] flex-col justify-end p-5 text-white sm:min-h-[580px] sm:p-12">
-            <h1 class="hero-fade max-w-2xl text-[clamp(2rem,5vw,3.8rem)] font-extrabold leading-[1.02] tracking-tight">Вікна та двері на заміну для будинків і квартир</h1>
-            <p class="hero-fade mt-4 max-w-lg text-white/80 md:text-lg">Власне виробництво в Дніпрі. Замір безкоштовно, монтаж за один день, гарантія 10 років.</p>
-            <div class="hero-fade mt-7 flex flex-wrap gap-2">
-              <a href="#calculator" class="rounded-full bg-signal px-6 py-3.5 font-semibold text-graphite" data-magnetic>Розрахувати вартість</a>
-              <a href="catalog.html" class="rounded-full border border-white/40 px-6 py-3.5 font-semibold backdrop-blur-sm">Каталог</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Marquee -->
-    <section aria-label="Переваги" class="border-y border-graphite/10 bg-graphite py-5 text-white">
-      <div class="marquee text-lg font-bold md:text-2xl" style="--marquee-speed: 32s">
-        <div class="marquee-track items-center gap-8 pr-8">
-          <span>Гарантія 10 років</span><span class="size-2.5 bg-signal"></span><span>Монтаж за один день</span><span class="size-2.5 bg-signal"></span><span>Власний завод у Дніпрі</span><span class="size-2.5 bg-signal"></span><span>Замір безкоштовно</span><span class="size-2.5 bg-signal"></span><span>Фурнітура Roto</span><span class="size-2.5 bg-signal"></span>
-        </div>
-        <div class="marquee-track items-center gap-8 pr-8" aria-hidden="true">
-          <span>Гарантія 10 років</span><span class="size-2.5 bg-signal"></span><span>Монтаж за один день</span><span class="size-2.5 bg-signal"></span><span>Власний завод у Дніпрі</span><span class="size-2.5 bg-signal"></span><span>Замір безкоштовно</span><span class="size-2.5 bg-signal"></span><span>Фурнітура Roto</span><span class="size-2.5 bg-signal"></span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Products -->
-    <section id="products" class="mx-auto max-w-[1440px] px-5 py-20 md:py-28 lg:px-8">
-      <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
-        <h2 data-split class="max-w-3xl text-[clamp(2.4rem,7vw,5.6rem)] font-extrabold leading-[0.95] tracking-tight">Що ми виготовляємо</h2>
-        <a href="catalog.html" class="self-start rounded-full border border-graphite/20 px-5 py-3 text-sm font-semibold hover:bg-graphite hover:text-white md:self-auto">Весь каталог</a>
-      </div>
-      <div class="mt-10 grid gap-3 md:mt-14 md:grid-cols-6 md:gap-4">
-        <a href="catalog.html#panoramic" class="group relative isolate flex min-h-[380px] flex-col justify-end overflow-hidden rounded-3xl p-6 text-white md:col-span-4 md:min-h-[460px]" data-cursor="Каталог">
-          <img class="absolute inset-0 -z-10 h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105" loading="lazy" src="https://images.unsplash.com/photo-1774199679021-db3b421867c3?auto=format&fit=crop&w=1400&q=80" alt="Вітальня з панорамними вікнами в ліс" />
-          <div class="absolute inset-0 -z-10 bg-gradient-to-t from-graphite/85 to-transparent"></div>
-          <h3 class="text-2xl font-bold md:text-3xl">Панорамне скління</h3><p class="mt-2 max-w-md text-white/80">Від підлоги до стелі, шириною до 6 метрів.</p>
-        </a>
-        <a href="catalog.html#doors" class="group relative isolate flex min-h-[380px] flex-col justify-end overflow-hidden rounded-3xl p-6 text-white md:col-span-2 md:min-h-[460px]" data-cursor="Каталог">
-          <img class="absolute inset-0 -z-10 h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105" loading="lazy" src="https://images.unsplash.com/photo-1613544723301-176686aa9f09?auto=format&fit=crop&w=900&q=80" alt="Сірі дерев'яні вхідні двері серед рослин" />
-          <div class="absolute inset-0 -z-10 bg-gradient-to-t from-graphite/85 to-transparent"></div>
-          <h3 class="text-2xl font-bold">Вхідні двері</h3><p class="mt-2 text-white/80">З терморозривом і замком класу RC4.</p>
-        </a>
-        <a href="catalog.html#windows" class="group relative isolate flex min-h-[320px] flex-col justify-end overflow-hidden rounded-3xl p-6 text-white md:col-span-3 md:min-h-[380px]" data-cursor="Каталог">
-          <img class="absolute inset-0 -z-10 h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105" loading="lazy" src="https://images.unsplash.com/photo-1613324061338-19d4528a5be9?auto=format&fit=crop&w=1200&q=80" alt="Біле металопластикове вікно в світлій кімнаті" />
-          <div class="absolute inset-0 -z-10 bg-gradient-to-t from-graphite/85 to-transparent"></div>
-          <h3 class="text-2xl font-bold">Металопластикові вікна</h3><p class="mt-2 max-w-md text-white/80">Профілі на 3, 5 і 7 камер, будь-який колір ламінації.</p>
-        </a>
-        <a href="catalog.html#sliding" class="group relative isolate flex min-h-[320px] flex-col justify-end overflow-hidden rounded-3xl p-6 text-white md:col-span-3 md:min-h-[380px]" data-cursor="Каталог">
-          <img class="absolute inset-0 -z-10 h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105" loading="lazy" src="https://images.unsplash.com/photo-1702724758750-9ff8d50f02e5?auto=format&fit=crop&w=1200&q=80" alt="Порожня кімната з розсувними скляними дверима" />
-          <div class="absolute inset-0 -z-10 bg-gradient-to-t from-graphite/85 to-transparent"></div>
-          <h3 class="text-2xl font-bold">Розсувні системи</h3><p class="mt-2 max-w-md text-white/80">Вихід на терасу без порогу, стулки до 300 кг.</p>
-        </a>
-      </div>
-    </section>
-
-    <!-- Anatomy -->
-    <section id="anatomy-section" class="bg-alu py-20 md:py-28">
-      <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-10 px-5 lg:grid-cols-[1.3fr_1fr] lg:items-center lg:gap-16 lg:px-8">
-        <div>
-          <h2 data-split class="max-w-2xl text-[clamp(2.4rem,7vw,5.6rem)] font-extrabold leading-[0.95] tracking-tight">Що всередині рами</h2>
-          <p class="mt-4 max-w-lg text-graphite/70">Розріз нашого профілю Тепло. Натисніть на точку, щоб дізнатися, навіщо кожна деталь.</p>
-          <div id="anatomy" class="relative mt-10 aspect-[4/3] w-full rounded-3xl bg-paper">
-            <svg viewBox="0 0 400 300" class="absolute inset-0 h-full w-full" aria-hidden="true">
-              <defs>
-                <linearGradient id="glassg" x1="0" x2="1"><stop offset="0" stop-color="#cfe3ee"/><stop offset="1" stop-color="#e8f2f7"/></linearGradient>
-                <pattern id="argon" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".9" fill="#8fb6cc"/></pattern>
-              </defs>
-              <rect x="30" y="40" width="160" height="220" rx="8" fill="#fff" stroke="#8c96a0" stroke-width="2"/>
-              <g fill="#f4f5f6" stroke="#c4cad0" stroke-width="1.5">
-                <rect x="42" y="52" width="40" height="52" rx="3"/><rect x="88" y="52" width="40" height="52" rx="3"/><rect x="134" y="52" width="44" height="52" rx="3"/>
-                <rect x="42" y="110" width="40" height="80" rx="3"/><rect x="134" y="110" width="44" height="80" rx="3"/>
-                <rect x="42" y="196" width="60" height="52" rx="3"/><rect x="108" y="196" width="70" height="52" rx="3"/>
-              </g>
-              <path d="M92 116v70h32v-70" fill="none" stroke="#5b636c" stroke-width="5" stroke-linejoin="round"/>
-              <rect x="88" y="110" width="40" height="80" rx="3" fill="none" stroke="#c4cad0" stroke-width="1.5"/>
-              <rect x="196" y="40" width="160" height="16" rx="3" fill="#1f2328" opacity=".85"/>
-              <rect x="196" y="244" width="160" height="16" rx="3" fill="#1f2328" opacity=".85"/>
-              <rect x="226" y="56" width="50" height="188" fill="url(#argon)"/>
-              <rect x="286" y="56" width="50" height="188" fill="url(#argon)"/>
-              <rect x="214" y="44" width="12" height="212" fill="url(#glassg)" stroke="#8fb6cc"/>
-              <rect x="276" y="44" width="10" height="212" fill="url(#glassg)" stroke="#8fb6cc"/>
-              <rect x="336" y="44" width="12" height="212" fill="url(#glassg)" stroke="#8fb6cc"/>
-              <rect x="228" y="46" width="46" height="10" rx="2" fill="#f2b705"/>
-              <rect x="288" y="46" width="46" height="10" rx="2" fill="#f2b705"/>
-              <circle cx="190" cy="62" r="6" fill="#1f2328"/><circle cx="190" cy="238" r="6" fill="#1f2328"/><circle cx="204" cy="62" r="5" fill="#1f2328"/>
-            </svg>
-          </div>
-        </div>
-        <div>
-          <div id="anatomy-info" class="min-h-48 rounded-3xl bg-paper p-6 md:p-8" aria-live="polite"></div>
-          <div id="anatomy-list" class="row-track -mx-5 mt-4 gap-2 px-5 lg:mx-0 lg:grid lg:px-0" role="tablist" aria-label="Деталі профілю"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Calculator -->
-    <section id="calculator" class="py-20 md:py-28">
-      <div class="mx-auto max-w-[1440px] px-5 lg:px-8">
-        <h2 data-split class="max-w-3xl text-[clamp(2.4rem,7vw,5.6rem)] font-extrabold leading-[0.95] tracking-tight">Скільки коштує вікно</h2>
-        <p class="mt-4 max-w-xl text-graphite/70">Орієнтовна ціна за вашими розмірами. Точну суму назве замірник після виїзду, це безкоштовно.</p>
-
-        <div class="mt-10 grid grid-cols-1 gap-4 lg:grid-cols-[1.35fr_1fr]">
-          <form id="calc" class="grid gap-8 rounded-3xl bg-white p-5 sm:p-8">
-            <div class="grid gap-6 sm:grid-cols-2">
-              <label class="grid gap-3"><span class="flex justify-between text-sm font-semibold">Ширина <output id="w-val" class="font-normal text-graphite/60"></output></span>
-                <input type="range" name="width" min="500" max="3000" step="50" value="1400" />
-              </label>
-              <label class="grid gap-3"><span class="flex justify-between text-sm font-semibold">Висота <output id="h-val" class="font-normal text-graphite/60"></output></span>
-                <input type="range" name="height" min="500" max="2500" step="50" value="1400" />
-              </label>
-            </div>
-            <fieldset><legend class="text-sm font-semibold">Профіль</legend><div data-profiles class="mt-3 grid gap-2 sm:grid-cols-3"></div></fieldset>
-            <fieldset><legend class="text-sm font-semibold">Склопакет</legend><div data-glass class="mt-3 grid gap-2 sm:grid-cols-3"></div></fieldset>
-            <div class="grid gap-6 sm:grid-cols-2">
-              <fieldset>
-                <legend class="text-sm font-semibold">Стулки, що відкриваються</legend>
-                <div class="mt-3 grid grid-cols-3 gap-2">
-                  <label><input class="peer sr-only" type="radio" name="sashes" value="0" /><span class="opt text-center">Глухе</span></label>
-                  <label><input class="peer sr-only" type="radio" name="sashes" value="1" checked /><span class="opt text-center">1</span></label>
-                  <label><input class="peer sr-only" type="radio" name="sashes" value="2" /><span class="opt text-center">2</span></label>
-                </div>
-              </fieldset>
-              <fieldset>
-                <legend class="text-sm font-semibold">Колір рами: <span id="color-name" class="font-normal"></span></legend>
-                <div data-colors class="mt-3 flex gap-3"></div>
-              </fieldset>
-            </div>
-            <fieldset class="grid gap-3">
-              <legend class="mb-3 text-sm font-semibold">Додатково</legend>
-              <label class="flex cursor-pointer items-center gap-3"><input type="checkbox" name="install" checked class="size-5 accent-graphite" />Монтаж, відкоси і вивіз старого вікна</label>
-              <label class="flex cursor-pointer items-center gap-3"><input type="checkbox" name="net" class="size-5 accent-graphite" />Москітна сітка</label>
-              <label class="flex cursor-pointer items-center gap-3"><input type="checkbox" name="sill" class="size-5 accent-graphite" />Нове підвіконня</label>
-            </fieldset>
-          </form>
-
-          <div class="flex flex-col rounded-3xl bg-graphite p-5 text-white sm:p-8 lg:sticky lg:top-24 lg:self-start">
-            <svg viewBox="0 0 260 250" class="mx-auto w-full max-w-[300px]" role="img" aria-label="Схема вікна з обраними розмірами">
-              <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dbe9f1"/><stop offset="1" stop-color="#a9c4d4"/></linearGradient></defs>
-              <rect id="preview-frame" rx="4" stroke-width="3" />
-              <g id="preview-panes"></g>
-              <text id="dim-w" text-anchor="middle" font-size="10" fill="#f2b705" font-family="Onest, sans-serif"></text>
-              <text id="dim-h" text-anchor="middle" font-size="10" fill="#f2b705" font-family="Onest, sans-serif"></text>
-            </svg>
-            <ul id="calc-lines" class="mt-6 grid gap-2 border-t border-white/15 pt-5 text-sm"></ul>
-            <div class="mt-5 flex items-end justify-between gap-4 border-t border-white/15 pt-5">
-              <span class="text-white/60">Орієнтовно</span>
-              <output id="calc-price" class="text-4xl font-extrabold tracking-tight text-signal" aria-live="polite"></output>
-            </div>
-            <a href="#contact" class="mt-6 block rounded-full bg-white px-6 py-3.5 text-center font-semibold text-graphite transition-colors hover:bg-signal">Замовити точний замір</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Process -->
-    <section id="process" class="mx-auto max-w-[1440px] px-5 pb-20 md:pb-28 lg:px-8">
-      <h2 data-split class="text-[clamp(2.4rem,7vw,5.6rem)] font-extrabold leading-[0.95] tracking-tight">Від заміру до гарантії</h2>
-      <div class="relative mt-12">
-        <div class="absolute left-0 right-0 top-6 hidden h-0.5 bg-graphite/10 lg:block"><div id="process-line" class="h-full origin-left bg-signal"></div></div>
-        <ol class="relative grid gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
-          <li><span class="grid size-12 place-items-center rounded-full bg-graphite text-lg font-bold text-signal">1</span><h3 class="mt-5 text-xl font-bold">Замір</h3><p class="mt-2 text-graphite/70">Приїдемо у зручний день, по Дніпру безкоштовно. Привеземо зразки профілів і фурнітури.</p></li>
-          <li><span class="grid size-12 place-items-center rounded-full bg-graphite text-lg font-bold text-signal">2</span><h3 class="mt-5 text-xl font-bold">Виробництво</h3><p class="mt-2 text-graphite/70">7–10 робочих днів на нашому заводі. Надішлемо фото готових виробів перед відвантаженням.</p></li>
-          <li><span class="grid size-12 place-items-center rounded-full bg-graphite text-lg font-bold text-signal">3</span><h3 class="mt-5 text-xl font-bold">Монтаж</h3><p class="mt-2 text-graphite/70">Одна бригада, один день. Захищаємо меблі плівкою і забираємо сміття з собою.</p></li>
-          <li><span class="grid size-12 place-items-center rounded-full bg-graphite text-lg font-bold text-signal">4</span><h3 class="mt-5 text-xl font-bold">Гарантія</h3><p class="mt-2 text-graphite/70">10 років на профіль, 3 роки на монтаж. Перше регулювання фурнітури через рік безкоштовно.</p></li>
+  <section class="section" id="steps" style="--hm: 2" data-moment="pinned-chapters" aria-labelledby="steps-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="steps-h">Від заміру до монтажу</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>Замір</h3>
+            <p>Замірник приїжджає в зручний день, міряє прорізи і на місці допомагає обрати профіль. Ціну надсилаємо наступного дня.</p>
+            <figure class="mo-pc__visual"><img src="https://images.unsplash.com/photo-1787539386490-85a97302af03?auto=format&fit=crop&w=1400&h=1000&q=80" alt="Вікно в порожній кімнаті перед заміною" loading="lazy" data-source="library" data-subject="a window opening"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Виробництво</h3>
+            <p>Ріжемо профіль і збираємо вікна в цеху на Криворізькій. Склопакети ставимо в день відвантаження.</p>
+            <figure class="mo-pc__visual"><img src="https://images.unsplash.com/photo-1783587616528-a37972228563?auto=format&fit=crop&w=1400&h=1000&q=80" alt="Відкрита дерев’яна стулка з інструментами на підвіконні" loading="lazy" data-source="library" data-subject="a frame being assembled"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Монтаж</h3>
+            <p>Бригада знімає старе вікно, ставить нове і робить укоси за один день. Сміття забираємо з собою.</p>
+            <figure class="mo-pc__visual"><img src="https://images.unsplash.com/photo-1646640381839-02748ae8ddf0?auto=format&fit=crop&w=1400&h=1000&q=80" alt="Монтажник закручує раму шуруповертом" loading="lazy" data-source="library" data-subject="the fitting crew"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Здача роботи</h3>
+            <p>Перевіряємо кожну стулку разом з вами, налаштовуємо фурнітуру і залишаємо договір з гарантією.</p>
+            <figure class="mo-pc__visual"><img src="https://images.unsplash.com/photo-1615965149280-8c380be22930?auto=format&fit=crop&w=1400&h=1000&q=80" alt="Коридор з рядом нових вікон у дерев’яних рамах" loading="lazy" data-source="library" data-subject="finished windows"></figure>
+          </li>
         </ol>
       </div>
-      <div class="mt-14 grid grid-cols-2 gap-3 md:grid-cols-4">
-        <div class="col-span-2 overflow-hidden rounded-3xl"><img data-parallax="6" class="aspect-[16/10] w-full scale-110 object-cover" loading="lazy" src="https://images.unsplash.com/photo-1646640381839-02748ae8ddf0?auto=format&fit=crop&w=1200&q=80" alt="Монтажник працює з дрилем" /></div>
-        <div class="overflow-hidden rounded-3xl"><img class="aspect-square h-full w-full object-cover" loading="lazy" src="https://images.unsplash.com/photo-1583691028182-e8f01e74bfa2?auto=format&fit=crop&w=700&q=80" alt="Срібна ручка на сірих дверях" /></div>
-        <div class="overflow-hidden rounded-3xl"><img class="aspect-square h-full w-full object-cover" loading="lazy" src="https://images.unsplash.com/photo-1783587616528-a37972228563?auto=format&fit=crop&w=700&q=80" alt="Молоток і дриль на підвіконні під час ремонту" /></div>
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="bg-graphite py-20 text-white md:py-28" data-row>
-      <div class="mx-auto flex max-w-[1440px] flex-col justify-between gap-6 px-5 md:flex-row md:items-end lg:px-8">
-        <div>
-          <h2 data-split class="text-[clamp(2.4rem,7vw,5.6rem)] font-extrabold leading-[0.95] tracking-tight">Наші роботи</h2>
-          <dl class="mt-8 flex gap-10">
-            <div><dt class="text-sm text-white/50">Об'єктів</dt><dd class="mt-1 text-4xl font-extrabold text-signal" data-count="2400" data-suffix="+">2 400+</dd></div>
-            <div><dt class="text-sm text-white/50">Років на ринку</dt><dd class="mt-1 text-4xl font-extrabold text-signal" data-count="12">12</dd></div>
-          </dl>
-        </div>
-        <div class="flex gap-2">
-          <button type="button" data-row-prev class="grid size-12 place-items-center rounded-full border border-white/25 hover:bg-white hover:text-graphite" aria-label="Попередній проєкт"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M11 3L5 9l6 6"/></svg></button>
-          <button type="button" data-row-next class="grid size-12 place-items-center rounded-full border border-white/25 hover:bg-white hover:text-graphite" aria-label="Наступний проєкт"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3l6 6-6 6"/></svg></button>
-        </div>
-      </div>
-      <div data-row-track class="row-track mt-10 gap-4 px-5 scroll-px-5 lg:px-8">
-        <figure class="w-[82vw] max-w-[520px]"><img class="aspect-[4/3] w-full rounded-3xl object-cover" loading="lazy" src="https://images.unsplash.com/photo-1706164971309-fb4785fe6ceb?auto=format&fit=crop&w=1100&q=80" alt="Сучасний будинок з доріжкою до вхідних дверей" /><figcaption class="mt-4"><b class="font-bold">Будинок у Підгородному</b><span class="block text-sm text-white/55">14 вікон, вхідні двері, профіль Тепло</span></figcaption></figure>
-        <figure class="w-[82vw] max-w-[520px]"><img class="aspect-[4/3] w-full rounded-3xl object-cover" loading="lazy" src="https://images.unsplash.com/photo-1721815693498-cc28507c0ba2?auto=format&fit=crop&w=1100&q=80" alt="Двоповерховий будинок з великими вікнами і балконами" /><figcaption class="mt-4"><b class="font-bold">Котедж на Ігрені</b><span class="block text-sm text-white/55">Фасадне скління, антрацит</span></figcaption></figure>
-        <figure class="w-[82vw] max-w-[520px]"><img class="aspect-[4/3] w-full rounded-3xl object-cover" loading="lazy" src="https://images.unsplash.com/photo-1726471809607-b7f016a1696e?auto=format&fit=crop&w=1100&q=80" alt="Модерний будинок з басейном" /><figcaption class="mt-4"><b class="font-bold">Будинок у Новоселівці</b><span class="block text-sm text-white/55">Панорамні вікна і HST на терасу</span></figcaption></figure>
-        <figure class="w-[82vw] max-w-[520px]"><img class="aspect-[4/3] w-full rounded-3xl object-cover" loading="lazy" src="https://images.unsplash.com/photo-1615965149280-8c380be22930?auto=format&fit=crop&w=1100&q=80" alt="Світла кімната з паркетом і вікнами в підлогу" /><figcaption class="mt-4"><b class="font-bold">Квартира на Набережній</b><span class="block text-sm text-white/55">Заміна 5 вікон за один день</span></figcaption></figure>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="mx-auto max-w-[1440px] px-5 py-20 md:py-28 lg:px-8">
-      <div class="grid grid-cols-1 gap-12 lg:grid-cols-2">
-        <div>
-          <h2 data-split class="text-[clamp(2.4rem,7vw,5.6rem)] font-extrabold leading-[0.95] tracking-tight">Викликати замірника</h2>
-          <p class="mt-5 max-w-md text-lg text-graphite/70">Передзвонимо протягом години в робочий час і домовимося про день виїзду.</p>
-          <dl class="mt-10 grid gap-6 sm:grid-cols-2">
-            <div><dt class="text-sm text-graphite/50">Шоурум і виробництво</dt><dd class="mt-1">Дніпро, вул. Криворізька, 7</dd></div>
-            <div><dt class="text-sm text-graphite/50">Графік</dt><dd class="mt-1">Пн–Пт 8:00–18:00, Сб 9:00–15:00</dd></div>
-            <div><dt class="text-sm text-graphite/50">Телефон</dt><dd class="mt-1"><a class="font-semibold hover:underline" href="tel:+380567001020">+380 56 700 10 20</a></dd></div>
-            <div><dt class="text-sm text-graphite/50">Пошта</dt><dd class="mt-1"><a class="hover:underline" href="mailto:hello@rama.example">hello@rama.example</a></dd></div>
-          </dl>
-        </div>
-        <div class="rounded-3xl bg-graphite p-5 text-white sm:p-8">
-          <form class="grid gap-4" data-demo-form="contact-done" novalidate>
-            <label class="grid gap-2 text-sm">Ім'я<input class="field" name="name" autocomplete="name" required /></label>
-            <label class="grid gap-2 text-sm">Телефон<input class="field" name="phone" type="tel" autocomplete="tel" placeholder="+380" required /></label>
-            <div class="grid gap-4 sm:grid-cols-2">
-              <label class="grid gap-2 text-sm">Населений пункт<select class="field" name="city"><option>Дніпро</option><option>Кам'янське</option><option>Самар</option><option>Інший у області</option></select></label>
-              <label class="grid gap-2 text-sm">Зручно приїхати<select class="field" name="when"><option>Найближчим часом</option><option>У будній день</option><option>У суботу</option></select></label>
-            </div>
-            <label class="grid gap-2 text-sm">Що замінити, за бажанням<input class="field" name="note" placeholder="Наприклад, 3 вікна і балконний блок" /></label>
-            <button class="mt-2 rounded-full bg-signal px-7 py-4 font-semibold text-graphite transition-colors hover:bg-white">Викликати замірника</button>
-          </form>
-          <div id="contact-done" hidden tabindex="-1" class="py-6">
-            <p class="text-3xl font-extrabold">Заявку прийнято</p>
-            <p class="mt-2 text-white/70">Менеджер передзвонить протягом години в робочий час.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="overflow-hidden bg-graphite pb-24 pt-14 text-white md:pb-10">
-    <p class="giant px-2 text-center text-white/95" aria-hidden="true">РАМА</p>
-    <div class="mx-auto mt-10 flex max-w-[1440px] flex-col justify-between gap-3 border-t border-white/10 px-5 pt-6 text-sm text-white/50 sm:flex-row lg:px-8">
-      <p>© <span data-year></span> РАМА. Демо-сайт, компанія вигадана, ціни орієнтовні.</p>
-      <p>Фото: Unsplash</p>
+      <div class="mo-pc__visuals frame"></div>
     </div>
-  </footer>
+  </section>
 
-  <a href="#calculator" data-sticky-cta="#calculator" class="fixed inset-x-3 bottom-3 z-30 flex items-center justify-between rounded-full bg-signal py-2 pl-6 pr-2 font-semibold text-graphite shadow-[0_20px_40px_-10px_rgb(0_0_0/.4)] md:hidden">
-    Розрахувати вартість
-    <span class="grid size-11 place-items-center rounded-full bg-graphite text-signal"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3l6 6-6 6"/></svg></span>
-  </a>
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 section-head"><h2 id="faq-h">Часті питання</h2><p>Відповідаємо так само, як замірник на місці.</p></div>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3>Який профіль обрати?</h3><p>Для балкона вистачає 3 камер, для квартири беріть 5, для приватного будинку радимо 7 камер і глибину 82 мм.</p></div>
+          <div class="faq__item"><h3>Скільки коштує замір?</h3><p>Нічого. Замірник приїжджає по Дніпру безкоштовно, навіть якщо ви потім не замовите.</p></div>
+          <div class="faq__item"><h3>Чи можна міняти вікна взимку?</h3><p>Так. Ми міняємо по одному вікну, тож кімната відкрита не довше години.</p></div>
+          <div class="faq__item"><h3>Хто робить укоси і підвіконня?</h3><p>Та сама бригада в день монтажу. Окремо нічого замовляти не треба.</p></div>
+          <div class="faq__item"><h3>Що з гарантією?</h3><p>Ви отримуєте договір з гарантією на вікно і на монтаж. Терміни замірник називає під час заміру.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="book" aria-labelledby="book-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-6 stack-6">
+          <div class="section-head"><h2 id="book-h">Замовити замір</h2><p>Напишіть адресу і зручний день. Підтвердимо час листом протягом робочого дня.</p></div>
+          <form class="form" action="mailto:hello@rama.example" method="post" enctype="text/plain" data-endpoint="" data-sent="Заявку на замір отримано. Підтвердимо час протягом робочого дня." novalidate>
+            <div class="field"><label for="f-name">Ім’я</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+              <p class="field__error" id="f-name-err" hidden>Напишіть, як до вас звертатися.</p></div>
+            <div class="field"><label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+              <p class="field__error" id="f-email-err" hidden>Напишіть email з @, наприклад name@gmail.com.</p></div>
+            <div class="field"><label for="f-addr">Адреса об’єкта</label>
+              <input id="f-addr" name="address" type="text" autocomplete="street-address" required aria-describedby="f-addr-err">
+              <p class="field__error" id="f-addr-err" hidden>Напишіть вулицю і будинок, куди приїхати.</p></div>
+            <div class="field"><label for="f-date">Зручний день</label>
+              <input id="f-date" name="date" type="text" autocomplete="off" required aria-describedby="f-date-err">
+              <p class="field__error" id="f-date-err" hidden>Напишіть день, коли зручно прийняти замірника.</p></div>
+            <div class="btn-row"><button class="btn btn--primary" type="submit">Замовити замір</button></div>
+            <p class="form__status" role="status" data-form-status></p>
+          </form>
+        </div>
+        <figure class="frame frame--photo span-6 start-7 book__photo"><img class="frame__img" src="https://images.unsplash.com/photo-1774199679021-db3b421867c3?auto=format&fit=crop&w=1300&h=1000&q=80" alt="Вітальня з великими вікнами в дерев’яних рамах" loading="lazy" data-source="library" data-subject="a living room after fitting"></figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--visit" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Замовити безкоштовний замір</h2>
+        <p>Замірник приїде в зручний для вас день по Дніпру і області.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="#book">Замовити замір<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <address class="footer__address">Криворізька вулиця, Дніпро</address>
+          <p>Шоурум і цех в одному місці. <a class="link" href="https://www.openstreetmap.org/search?query=%D0%9A%D1%80%D0%B8%D0%B2%D0%BE%D1%80%D1%96%D0%B7%D1%8C%D0%BA%D0%B0%20%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F%20%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE">Прокласти маршрут</a></p>
+        </div>
+        <div class="span-6 start-7 stack-4">
+          <h3>Шоурум</h3>
+          <dl class="hours" data-tz="Europe/Kyiv" data-assumed><dt data-days="mon-fri">Понеділок – п’ятниця</dt><dd>9:00–18:00</dd><dt data-days="sat">Субота</dt><dd>10:00–15:00</dd></dl>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 RAMA</span>
+        <details class="credits"><summary>Фото: Unsplash</summary><p>Усі фотографії взяті з Unsplash за ліцензією Unsplash.</p></details>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Швидкі дії">
+  <a class="btn btn--primary" href="#book">Замовити замір</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
 </body>
 </html>
