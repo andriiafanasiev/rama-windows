@@ -67,3 +67,4 @@ input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius
 
 .hero-in { opacity: 1; }
 .js:not(.reduced) .hero-in { opacity: 0; transform: translateY(24px); }
+h1, h2 { hyphens: auto; overflow-wrap: break-word; }
