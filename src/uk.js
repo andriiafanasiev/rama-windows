@@ -76,4 +76,5 @@ export const uk = {
   'footer.lang': 'Мова',
   'footer.demo': 'Демо-сайт. RAMA вигадана компанія, ціни для прикладу, фото з Unsplash.',
   'footer.by': 'Дизайн і розробка:',
+  'footer.name': 'Андрій Левченко',
 };
